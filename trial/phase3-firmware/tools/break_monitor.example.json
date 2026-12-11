@@ -1,0 +1,10 @@
+{
+  "work": 15,
+  "break": 3,
+  "nag": 2,
+  "message": "TAKE A BREAK",
+  "port": null,
+  "http": null,
+  "token": "",
+  "poll": 5
+}
